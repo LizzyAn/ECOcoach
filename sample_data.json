@@ -1,0 +1,24 @@
+{
+  "sample_users": [
+    {
+      "username": "user1",
+      "profile": {
+        "location": "San Francisco, CA",
+        "household_size": 2,
+        "diet": "flexitarian",
+        "commute_type": "car",
+        "commute_distance": 15
+      }
+    },
+    {
+      "username": "user2",
+      "profile": {
+        "location": "New York, NY",
+        "household_size": 4,
+        "diet": "vegetarian",
+        "commute_type": "subway",
+        "commute_distance": 8
+      }
+    }
+  ]
+}
